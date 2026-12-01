@@ -1,0 +1,6 @@
+{
+  "name": "ستاكـس · بان كيك باللبن الرائب",
+  "description": "تجربة ستاكـس التفاعلية لبيع البان كيك الطازج والصوصات بالجنيه المصري مع خيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
